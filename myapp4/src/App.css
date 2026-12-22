@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Calibri, Arial, sans-serif;
+}
+
+/* App.js-dəki əsas div */
+#root > div {
+  position: relative;
+  width: 840px;
+  min-height: 590px;
+  margin: 50px auto;
+  padding: 25px 0;
+  border: 4px solid #000;
+}
+
+/* ProductForm-un div-i: sağ tərəf */
+#root > div > div:has(> .product-form) {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 405px;
+  border-left: 6px solid #00a2e8;
+}
